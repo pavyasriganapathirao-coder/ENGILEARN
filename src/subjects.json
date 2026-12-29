@@ -1,0 +1,437 @@
+[
+  {
+    "id": "dmgt",
+    "title": "Discrete Mathematics & Graph Theory",
+    "semester": 1,
+    "units": [
+      {
+        "name": "Unit 1: Mathematical Logic",
+        "topics": [
+          { "topic": "Statements", "video": "https://www.youtube.com/embed/Qj79_Y8Yy30" },
+          { "topic": "Connectives", "video": "https://www.youtube.com/embed/f_vS_6jX04U" },
+          { "topic": "Truth Tables", "video": "https://www.youtube.com/embed/f_vS_6jX04U" },
+          { "topic": "Tautologies", "video": "https://www.youtube.com/embed/f_vS_6jX04U" },
+          { "topic": "Contradictions", "video": "https://www.youtube.com/embed/f_vS_6jX04U" },
+          { "topic": "Normal Forms", "video": "https://www.youtube.com/embed/f_vS_6jX04U" },
+          { "topic": "Rules of Inference", "video": "https://www.youtube.com/embed/f_vS_6jX04U" }
+        ]
+      },
+      {
+        "name": "Unit 2: Predicate Logic",
+        "topics": [
+          { "topic": "Predicates", "video": "" },
+          { "topic": "Quantifiers", "video": "" },
+          { "topic": "Universe of Discourse", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 3: Combinatorics",
+        "topics": [
+          { "topic": "Counting Principles", "video": "" },
+          { "topic": "Permutations", "video": "" },
+          { "topic": "Combinations", "video": "" },
+          { "topic": "Pigeonhole Principle", "video": "" },
+          { "topic": "Relations", "video": "" },
+          { "topic": "Posets", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 4: Algebraic Structures",
+        "topics": [
+          { "topic": "Groups", "video": "" },
+          { "topic": "Subgroups", "video": "" },
+          { "topic": "Monoids", "video": "" },
+          { "topic": "Lagrange’s Theorem", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 5: Recurrence Relations",
+        "topics": [
+          { "topic": "Iterative Method", "video": "" },
+          { "topic": "Characteristic Roots", "video": "" },
+          { "topic": "Generating Functions", "video": "" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ai",
+    "title": "Artificial Intelligence",
+    "semester": 1,
+    "units": [
+      {
+        "name": "Unit 1: Introduction",
+        "topics": [
+          { "topic": "Intelligent Agents", "video": "" },
+          { "topic": "Problem Solving", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 2: Searching Techniques",
+        "topics": [
+          { "topic": "BFS", "video": "" },
+          { "topic": "DFS", "video": "" },
+          { "topic": "Uniform Cost Search", "video": "" },
+          { "topic": "A*", "video": "" },
+          { "topic": "Hill Climbing", "video": "" },
+          { "topic": "Game Playing", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 3: Knowledge Representation",
+        "topics": [
+          { "topic": "Predicate Logic", "video": "" },
+          { "topic": "Semantic Networks", "video": "" },
+          { "topic": "Frames", "video": "" },
+          { "topic": "Probability", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 4: Machine Learning Basics",
+        "topics": [
+          { "topic": "Decision Trees", "video": "" },
+          { "topic": "Neural Networks", "video": "" },
+          { "topic": "Reinforcement Learning", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 5: Expert Systems",
+        "topics": [
+          { "topic": "MYCIN", "video": "" },
+          { "topic": "XCON", "video": "" },
+          { "topic": "Applications", "video": "" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adsa",
+    "title": "Advanced Data Structures & Algorithms",
+    "semester": 1,
+    "units": [
+      {
+        "name": "Unit 1: Basic Data Structures",
+        "topics": [
+          { "topic": "Arrays", "video": "" },
+          { "topic": "Linked Lists", "video": "" },
+          { "topic": "Stacks", "video": "" },
+          { "topic": "Queues", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 2: Trees",
+        "topics": [
+          { "topic": "Trees", "video": "" },
+          { "topic": "Binary Trees", "video": "" },
+          { "topic": "BST", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 3: Graphs",
+        "topics": [
+          { "topic": "Graphs", "video": "" },
+          { "topic": "BFS", "video": "" },
+          { "topic": "DFS", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 4: Sorting & Searching",
+        "topics": [
+          { "topic": "Sorting (Merge, Quick)", "video": "" },
+          { "topic": "Searching", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 5: Complexity",
+        "topics": [
+          { "topic": "Complexity Analysis", "video": "" },
+          { "topic": "Big-O", "video": "" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "oops-java",
+    "title": "Object Oriented Programming through Java",
+    "semester": 1,
+    "units": [
+      {
+        "name": "Unit 1: Java Basics",
+        "topics": [
+          { "topic": "Basics", "video": "" },
+          { "topic": "Data Types", "video": "" },
+          { "topic": "Operators", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 2: Classes & Objects",
+        "topics": [
+          { "topic": "Classes", "video": "" },
+          { "topic": "Objects", "video": "" },
+          { "topic": "Methods", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 3: OOP Concepts",
+        "topics": [
+          { "topic": "Inheritance", "video": "" },
+          { "topic": "Polymorphism", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 4: Advanced Java",
+        "topics": [
+          { "topic": "Exception Handling", "video": "" },
+          { "topic": "Multithreading", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 5: Collections",
+        "topics": [
+          { "topic": "Collections Framework", "video": "" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "python",
+    "title": "Python Programming",
+    "semester": 1,
+    "units": [
+      {
+        "name": "Unit 1: Python Basics",
+        "topics": [
+          { "topic": "Variables", "video": "" },
+          { "topic": "Data Types", "video": "" },
+          { "topic": "Operators", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 2: Control & Functions",
+        "topics": [
+          { "topic": "Control Statements", "video": "" },
+          { "topic": "Functions", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 3: Data Structures",
+        "topics": [
+          { "topic": "Lists", "video": "" },
+          { "topic": "Tuples", "video": "" },
+          { "topic": "Dictionaries", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 4: Advanced Python",
+        "topics": [
+          { "topic": "File Handling", "video": "" },
+          { "topic": "OOP", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 5: Libraries",
+        "topics": [
+          { "topic": "NumPy", "video": "" },
+          { "topic": "Pandas Basics", "video": "" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "evs",
+    "title": "Environmental Science",
+    "semester": 1,
+    "units": [
+      {
+        "name": "Core Concepts",
+        "topics": [
+          { "topic": "Ecosystems", "video": "" },
+          { "topic": "Biodiversity", "video": "" },
+          { "topic": "Pollution", "video": "" },
+          { "topic": "Climate Change", "video": "" },
+          { "topic": "Sustainability", "video": "" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "uhv",
+    "title": "Universal Human Values",
+    "semester": 1,
+    "units": [
+      {
+        "name": "Core Values",
+        "topics": [
+          { "topic": "Ethics", "video": "" },
+          { "topic": "Harmony", "video": "" },
+          { "topic": "Values", "video": "" },
+          { "topic": "Human Relationships", "video": "" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mefa",
+    "title": "Managerial Economics & Financial Analysis",
+    "semester": 2,
+    "units": [
+      {
+        "name": "Economics & Finance",
+        "topics": [
+          { "topic": "Demand", "video": "" },
+          { "topic": "Supply", "video": "" },
+          { "topic": "Market", "video": "" },
+          { "topic": "Financial Analysis", "video": "" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ps",
+    "title": "Probability & Statistics",
+    "semester": 2,
+    "units": [
+      {
+        "name": "Unit 1: Probability Basics",
+        "topics": [
+          { "topic": "Probability Basics", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 2: Random Variables",
+        "topics": [
+          { "topic": "Random Variables", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 3: Distributions",
+        "topics": [
+          { "topic": "Distributions", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 4: Sampling",
+        "topics": [
+          { "topic": "Sampling & Estimation", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 5: Testing",
+        "topics": [
+          { "topic": "Hypothesis Testing", "video": "" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ml",
+    "title": "Machine Learning",
+    "semester": 2,
+    "units": [
+      {
+        "name": "Unit 1: Introduction",
+        "topics": [
+          { "topic": "Introduction", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 2: Regression",
+        "topics": [
+          { "topic": "Regression", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 3: Classification",
+        "topics": [
+          { "topic": "Classification", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 4: Clustering",
+        "topics": [
+          { "topic": "Clustering", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 5: Deep Learning",
+        "topics": [
+          { "topic": "Neural Networks", "video": "" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dbms",
+    "title": "Database Management Systems",
+    "semester": 2,
+    "units": [
+      {
+        "name": "Unit 1: ER Model",
+        "topics": [
+          { "topic": "ER Model", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 2: Relational Model",
+        "topics": [
+          { "topic": "Relational Model", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 3: SQL",
+        "topics": [
+          { "topic": "SQL", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 4: Transactions",
+        "topics": [
+          { "topic": "Transactions", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 5: Indexing",
+        "topics": [
+          { "topic": "Indexing", "video": "" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dlco",
+    "title": "Digital Logic & Computer Organization",
+    "semester": 2,
+    "units": [
+      {
+        "name": "Unit 1: Logic Gates",
+        "topics": [
+          { "topic": "Logic Gates", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 2: Boolean Algebra",
+        "topics": [
+          { "topic": "Boolean Algebra", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 3: Combinational Circuits",
+        "topics": [
+          { "topic": "Combinational Circuits", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 4: Sequential Circuits",
+        "topics": [
+          { "topic": "Sequential Circuits", "video": "" }
+        ]
+      },
+      {
+        "name": "Unit 5: Memory",
+        "topics": [
+          { "topic": "Memory", "video": "" }
+        ]
+      }
+    ]
+  }
+]
